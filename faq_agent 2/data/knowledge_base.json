@@ -1,0 +1,472 @@
+{
+  "faqs": [
+
+    {
+      "id": "gol_setup",
+      "category": "group_order_link",
+      "keywords": ["how do i setup a group order", "how to make a store", "set up a store", "create a store", "setup a group order", "make a store", "how does a group order work"],
+      "answer": "Watch this walkthrough: https://www.loom.com/share/9eecee7280a84968ac636f233af6b387",
+      "next_step": null
+    },
+    {
+      "id": "gol_max_time",
+      "category": "group_order_link",
+      "keywords": ["how long", "max time", "maximum", "stay open", "expire", "limit", "30 days", "one month", "how many days", "keep open"],
+      "answer": "The limit is 30 days (one month) to keep a group order link open.",
+      "next_step": null
+    },
+    {
+      "id": "gol_extend",
+      "category": "group_order_link",
+      "keywords": ["extend", "push back", "move the date", "change close date", "new close date", "change the date", "extend the link", "extend link", "close date"],
+      "answer": "Go on the ops triage chat, mention the order number and new close date. If you don't hear back on the triage chat by 9pm EST, send an email to logistics with the same information and they will extend it. If the order has already tipped (passed the minimum and is in production), it cannot be extended.",
+      "next_step": "Ops triage chat: include order number + new close date"
+    },
+    {
+      "id": "gol_close_link_early",
+      "category": "group_order_link",
+      "keywords": ["close the link", "close it early", "close link now", "shut the link", "end the link", "close the order early", "close link early"],
+      "answer": "Email logistics with the order number and ask them to close the link early. You can also use the ops triage chat here.",
+      "next_step": "Subject: 'Close Link Early - Order #[number]'"
+    },
+    {
+      "id": "gol_friday_close",
+      "category": "group_order_link",
+      "keywords": ["close friday", "friday close", "closing friday", "close on friday", "friday night"],
+      "answer": "Closing on Friday means Monday production — it won't process over the weekend so might as well close it on Sunday. Or, close it on Thursday and it will go into production the following day.",
+      "next_step": "Close Thursday or earlier to keep the same production timeline"
+    },
+    {
+      "id": "gol_when_to_close",
+      "category": "group_order_link",
+      "keywords": ["when should i close", "when to close", "when close", "best time to close", "close the link when"],
+      "answer": "Work backward from the event date — close at least 2-3 weeks before so there's time for production and shipping. Avoid Fridays (Friday close = Monday production). If the client needs it before an event, always add guaranteed shipping (~$100).",
+      "next_step": null
+    },
+    {
+      "id": "gol_hit_minimum_early",
+      "category": "group_order_link",
+      "keywords": ["hit minimum", "reached minimum", "already at minimum", "tipped", "can i close early", "past minimum", "exceeded minimum"],
+      "answer": "Once you hit minimum you can close anytime — the order is ready to go. The 30-day limit is the max, not a required wait.",
+      "next_step": "Close it when you're confident you have all the orders you need"
+    },
+    {
+      "id": "gol_split_shipping",
+      "category": "group_order_link",
+      "keywords": ["split shipping", "group shipping", "individual shipping", "bulk shipping", "some ship to house some ship individually", "two shipping options", "separate shipping"],
+      "answer": "No — you can't have both on the same link. Make two separate links — one with group shipping, one with individual. Individual shipping costs customers $5-$8 at checkout. Make sure to email logistics or use the ops triage chat to let them know both order numbers, ask them to process together and combine the minimums manually before the deadline.",
+      "next_step": null
+    },
+    {
+      "id": "gol_two_locations",
+      "category": "group_order_link",
+      "keywords": ["two locations", "two addresses", "ship to two", "different addresses", "split between two"],
+      "answer": "Do 2 separate orders, processed together. Add an internal comment with both order numbers so they're tied, and price both at the combined quantity.",
+      "next_step": null
+    },
+    {
+      "id": "gol_marks_before_open",
+      "category": "group_order_link",
+      "keywords": ["marks approval", "open before approval", "approved before opening", "open link before", "open before marks", "open without approval"],
+      "answer": "You can submit the link for approval, but it won't go live until someone from the licensing team reviews it. Once approved, it moves from the 'needs approval' tab to More > Open Stores.",
+      "next_step": "When in doubt, wait — a day's delay is better than having to close and reopen"
+    },
+    {
+      "id": "gol_how_to_create",
+      "category": "group_order_link",
+      "keywords": ["how to create", "how do i make a link", "how to make a group order", "create a link", "set up a link", "new group order link", "how to set up link"],
+      "answer": "First check HelpJuice and watch this video: https://www.loom.com/share/9eecee7280a84968ac636f233af6b387 — In v4: click +store > fill out the product, design, set the price, close date, shipping option, and send the link to the client.",
+      "next_step": "Make sure the design is approved and the proof is ready before you open it"
+    },
+
+    {
+      "id": "discount_gpm_40",
+      "category": "discounts",
+      "keywords": ["gpm above 40", "over 40", "40 percent", "40%", "gpm is 40", "above 40"],
+      "answer": "You're good to place if the GPM is over 40% — no approval needed.",
+      "next_step": null
+    },
+    {
+      "id": "discount_gpm_38_40",
+      "category": "discounts",
+      "keywords": ["38", "39", "gpm between", "38 to 40", "38-40", "approval doc", "quoting approval", "below 40"],
+      "answer": "GPM between 38-40%: put it on the quoting approval doc and get sign-off before placing. Here is a video explaining how: https://www.loom.com/share/ea7d6e940984456886299b02a669c338 — Quoting approval doc: https://docs.google.com/spreadsheets/d/1CAyK4a-nAYlPnJ3iC76SNH8f4aQPE8ckWfBwx9sVck/edit?gid=0#gid=0",
+      "next_step": "Add a row on the quoting approval doc with the price, GPM, and order details"
+    },
+    {
+      "id": "discount_gpm_below_38",
+      "category": "discounts",
+      "keywords": ["below 38", "under 38", "37", "36", "35", "gpm too low", "very low gpm"],
+      "answer": "Below 38% GPM — you can still put it on the quoting approval doc, but it's less likely to get approved. Try to bring costs down first: cheaper blank, remove a color, switch print type.",
+      "next_step": "Try: cheaper blank garment, removing a color, or switching to DTG or 4-color process"
+    },
+    {
+      "id": "discount_how_much",
+      "category": "discounts",
+      "keywords": ["how much discount", "what discount", "how much can i discount", "maximum discount", "how big a discount", "discount limit", "apply a discount", "give a discount", "offer a discount", "discount options", "discount the price", "discount them", "proper way", "right way to discount", "asking for a discount", "wants a discount", "asking about a discount", "figure out the right discount"],
+      "answer": "Use the quoter to find the base price, then calculate what discount hits your target GPM. A 9% discount typically moves you from ~45% GPM to ~40% (no approval needed). A 12.2% discount gets you to ~38% GPM (needs approval). Pull the exact number from the quoter for the specific order.",
+      "next_step": "Check GPM in the quoter after applying the discount before sending the price"
+    },
+    {
+      "id": "discount_price_match",
+      "category": "discounts",
+      "keywords": ["price match", "competitor price", "match their price", "beat the price", "another company", "cheaper elsewhere", "other vendor"],
+      "answer": "Yes, we can price match. Ask the client to send over the competitor quote first.",
+      "next_step": "Get the quote, check what GPM we land at, put on approval doc if below 40%. Work with your BDM if you need specific strategy on how to navigate the conversation and keep leverage while negotiating."
+    },
+    {
+      "id": "discount_price_too_high",
+      "category": "discounts",
+      "keywords": ["price is too high", "too expensive", "can't afford", "price too high", "lower the price", "bring price down", "price way off", "way more than they want to spend", "cheaper option", "get it cheaper", "find something cheaper", "way too high", "price is way too high", "way too expensive", "looking at $", "they're looking at"],
+      "answer": "First check HelpJuice for a cheaper product option at their price point. Options to bring cost down: switch to a cheaper blank garment, remove a color, switch print type (DTG or 4-color process). You can also price match if they have a competitor quote.",
+      "next_step": "Have you already checked HelpJuice for a style in that price range? Work with your BDM and the 'how do I move this conversation forward' GPT: https://chatgpt.com/g/g-6840d5734e708191ae91f5bc0af13457-how-do-i-move-this-converation-forward"
+    },
+
+    {
+      "id": "timeline_standard",
+      "category": "timeline",
+      "keywords": ["how long", "turnaround", "when will it arrive", "how many weeks", "production time", "standard time", "normal time"],
+      "answer": "Standard screen print / most apparel: ~2 weeks. Supacolor: ~2 weeks. Stickers/buttons: ~2 weeks (via helpform). Lace, stitching, fabric stripes: add 2 weeks to the standard turnaround time. Custom thread/bagging & tagging: ~3 weeks. Hats: depends on style — check HelpJuice or email logistics. Pajamas/loungewear: 10-12 weeks in HelpJuice, but logistics can often find faster alternatives.",
+      "next_step": "For firm dates: check HelpJuice, and email logistics with proof number, qty, zip, and delivery date"
+    },
+    {
+      "id": "timeline_supacolor",
+      "category": "timeline",
+      "keywords": ["supacolor", "supa color", "supacolour"],
+      "answer": "Supacolor takes ~2 weeks unless expedited. It's similar to digital print but with a slightly more plastic texture.",
+      "next_step": null
+    },
+    {
+      "id": "timeline_tight_deadline",
+      "category": "timeline",
+      "keywords": ["tight deadline", "need it by", "due date", "rush order", "rush shipping", "urgent", "asap", "need it fast", "fast order", "quick turnaround", "need them by", "need it by saturday", "by saturday", "need it this week", "is there anything we can do", "willing to pay whatever", "need it by friday", "need it by the weekend", "need it before", "can we still get it", "any way to get it", "hard due date", "HDD"],
+      "answer": "Email logistics and CC your BDM and licensing with subject: 'Urgent order with a tight due date'. Include: proof number, qty needed per design, delivery state and zip, and Hard Due Date (HDD). Ask licensing: 'Can we expedite the review of these designs?' Ask logistics: 'Can we make this delivery date work if I place the order by X date?'",
+      "next_step": "Post in the ops triage chat and text your BDM too for maximum coverage"
+    },
+    {
+      "id": "timeline_weekend",
+      "category": "timeline",
+      "keywords": ["weekend", "saturday", "sunday", "holidays", "after hours"],
+      "answer": "Only 1 person on logistics over weekends — expect 12-24 hour response time for weekend requests.",
+      "next_step": null
+    },
+    {
+      "id": "timeline_confirm_date",
+      "category": "timeline",
+      "keywords": ["confirm delivery", "can you confirm it arrives", "will it arrive by", "guarantee delivery", "confirm by date"],
+      "answer": "Email logistics with proof number, qty, shipping zip, and the delivery date. They'll confirm if it's feasible. You can also fill out a quoting/timeline question on the helpform.",
+      "next_step": "Subject: 'Timeline Confirm - Order #[proof number]'"
+    },
+
+    {
+      "id": "artwork_file_types",
+      "category": "artwork",
+      "keywords": ["file type", "what file", "ai file", "pdf file", "png file", "jpg", "send artwork", "artwork format", "what format", "design file"],
+      "answer": "Best file types: AI or PDF (vector). PNG works if 300 DPI or higher, transparent background. JPG usually won't work — edges get blurry.",
+      "next_step": "If the client only has a JPEG, ask if they have an original file or can contact whoever made it"
+    },
+    {
+      "id": "artwork_max_colors",
+      "category": "artwork",
+      "keywords": ["how many colors", "max colors", "color limit", "maximum colors", "colors allowed", "color count"],
+      "answer": "Screen print: typically 8 colors max, but best to stick to 4 colors and qty 24-36 to avoid a price spike. More is possible but expensive. Supacolor/DTG: unlimited colors at no extra cost. Can also pivot to 4-color process or simulated process if they want a photo-realistic look with 8+ colors on a budget.",
+      "next_step": null
+    },
+    {
+      "id": "artwork_proof_turnaround",
+      "category": "artwork",
+      "keywords": ["how long for proof", "proof turnaround", "when will proof be ready", "proof time", "how long proof takes", "proof eta"],
+      "answer": "Proof requests typically take about 24 hours. September and February are slower due to peak demand — plan accordingly. Weekends add delay — if you submit Friday, expect it Monday. You can always get a proof done faster in the design tool. For MTO requests, you can upload an existing mockup into ChatGPT and ask it to change the garment color if the client just wants a loose visual while waiting for the real proof.",
+      "next_step": "Need it faster? Fill out a helpform and post in ops triage chat with the proof number to rush it"
+    },
+    {
+      "id": "artwork_revision",
+      "category": "artwork",
+      "keywords": ["revise proof", "change the proof", "proof changes", "edit the proof", "tweak the design", "update proof", "proof revision"],
+      "answer": "Click on the existing proof number in v4, then hit 'Request Revision'. The art team will update it.",
+      "next_step": "Keep change requests specific: 'Make the text 20% bigger' is better than 'make it pop more'"
+    },
+
+    {
+      "id": "rush_proof",
+      "category": "routing",
+      "keywords": ["rush proof", "rush the proof", "rush a proof", "speed up proof", "get proof faster", "proof asap", "proof quickly", "need proof rushed"],
+      "answer": "Fill out a helpform and post in the ops triage chat. Include: proof number, estimated order value, and why you need it rushed.",
+      "next_step": "Don't just email — use both the helpform and ops triage chat for the fastest response"
+    },
+
+    {
+      "id": "min_below_minimum",
+      "category": "minimums",
+      "keywords": ["below minimum", "under minimum", "not enough for minimum", "only have 8", "only have 10", "less than 12", "can't hit minimum", "short of minimum", "order below min", "not enough orders"],
+      "answer": "Try combining designs (if identical height/width they share the minimum). You can also put it on the quoting approval doc to request an exception. Post in the ops triage chat and fill out a helpform if you need to extend the deadline or change minimums. Logistics can sometimes update the minimum for the specific order (if margins allow).",
+      "next_step": "Ops triage chat + helpform: include style, qty, and why you need the exception"
+    },
+    {
+      "id": "order_on_hold",
+      "category": "commission",
+      "keywords": ["order on hold", "on hold", "order held", "why is my order on hold", "order not moving", "order stopped", "order paused"],
+      "answer": "If the order was approved on the quoting approval doc, you still earn commission even if it goes on hold.",
+      "next_step": null
+    },
+    {
+      "id": "min_screen_print",
+      "category": "minimums",
+      "keywords": ["minimum", "min order", "minimum order", "how many minimum", "smallest order", "min qty", "min quantity", "least amount"],
+      "answer": "Screen printing: 12 minimum. Embroidery: 1 minimum. DTG (direct to garment): 1 minimum. Note: orders with a qty below 12 don't earn commission.",
+      "next_step": null
+    },
+    {
+      "id": "min_sweatset",
+      "category": "minimums",
+      "keywords": ["sweat set", "sweatset", "matching set", "hoodie set", "crewneck set", "minimum sweat"],
+      "answer": "Sweat sets can go below 12 minimum if you use a non-screen print method (DTG, embroidery) and items are in stock.",
+      "next_step": null
+    },
+    {
+      "id": "min_same_design",
+      "category": "minimums",
+      "keywords": ["same design", "count toward", "combine minimum", "same minimum", "different colors same design", "two colors", "share minimum", "towards minimum", "tank top and t-shirt", "different styles same design"],
+      "answer": "Yes — if the design is identical in height and width across garments, they count toward the same minimum. This applies even across different garment types (e.g., tank tops + t-shirts with the same design). Different designs = separate minimums.",
+      "next_step": "Example: 20 black shirts + 4 tank tops with same design = price both at qty 24"
+    },
+
+    {
+      "id": "invoice_does_fp",
+      "category": "invoice",
+      "keywords": ["invoice", "does fp do invoices", "can i get an invoice", "need an invoice", "provide invoice", "pre-order invoice"],
+      "answer": "Yes — auto-generated when you place the order. You can also create a pre-order invoice from HelpJuice before the order is placed if the client needs one early.",
+      "next_step": null
+    },
+    {
+      "id": "invoice_how_to_send",
+      "category": "invoice",
+      "keywords": ["how to send invoice", "send invoice", "client needs invoice", "where is invoice", "download invoice"],
+      "answer": "Invoice is automatically emailed to the client when the order is placed. To send manually: go to the Invoices tab on v4, download the PDF (the green icon in the middle of the page), and send the link of the PDF URL over text to the client.",
+      "next_step": null
+    },
+    {
+      "id": "invoice_due_date",
+      "category": "invoice",
+      "keywords": ["when is invoice due", "payment due", "how long to pay", "invoice due", "payment terms", "how many days to pay"],
+      "answer": "Standard payment window is 30 days. Extensions can be arranged — reach out to the finance team if needed.",
+      "next_step": null
+    },
+    {
+      "id": "invoice_extension",
+      "category": "invoice",
+      "keywords": ["extend invoice", "invoice extension", "more time to pay", "push invoice date", "delay payment", "net 45", "net 60"],
+      "answer": "Email finance@freshprints.com with the order number and the new requested payment date.",
+      "next_step": "Subject: 'Invoice Extension Request - Order #[number]'"
+    },
+    {
+      "id": "invoice_check",
+      "category": "invoice",
+      "keywords": ["pay by check", "check payment", "send check", "mail check", "paying with check", "pay with a check", "pay using a check", "sending a check"],
+      "answer": "Mail the check to the Boston P.O. Box address printed on the invoice.",
+      "next_step": null
+    },
+
+    {
+      "id": "commission_gpm",
+      "category": "commission",
+      "keywords": ["commission", "how does commission work", "earn commission", "get paid", "commission on order"],
+      "answer": "GPM above 40%: full commission, no approval. 38-40%: get approval first. Below 38%: this requires special escalation — put it on the approval doc but expect pushback. If the order is on hold and was approved on the doc, you still get commission. Voluntarily giving up commission is a last resort (e.g., you got approval at 38% but the only way to win the deal is to place it at 32%) — if you go this route, add a comment to the order page to give the team a heads up. Orders at 20% GPM or lower will not be processed (exception: reprints or printed samples).",
+      "next_step": null
+    },
+    {
+      "id": "reimbursement",
+      "category": "routing",
+      "keywords": ["reimbursement", "reimburse", "get reimbursed", "expense", "coffee", "paid back", "get money back", "bought them lunch", "client meeting cost"],
+      "answer": "Email finance@freshprints.com with your receipt (or card screenshot if no receipt), your Venmo ID, and a note it was for a client meeting. CC your BDM.",
+      "next_step": "Subject: 'Client Meeting Reimbursement - [Your Name]'"
+    },
+    {
+      "id": "earnings_check",
+      "category": "commission",
+      "keywords": ["check my earnings", "see my sales", "how much have i made", "total sales", "commission breakdown", "my numbers", "thoughtspot"],
+      "answer": "Go to Thoughtspot, filter the CM column to your name, and add up totals by semester. For per-order commission breakdown, email finance@freshprints.com with order numbers.",
+      "next_step": null
+    },
+
+    {
+      "id": "missing_order",
+      "category": "shipping",
+      "keywords": ["missing", "didn't arrive", "not delivered", "never received", "items missing", "short on shirts", "wrong items", "order issue", "order problem"],
+      "answer": "Go to the order page and click 'Report Order Issue' in the top right corner. Let the client know you're really sorry and that it's your top priority to make things right — inform them you've escalated the issue with our order issues team and will keep them updated as soon as you hear back.",
+      "next_step": null
+    },
+    {
+      "id": "wrong_size",
+      "category": "shipping",
+      "keywords": ["wrong size", "size change", "ordered wrong size", "fix size", "change size", "incorrect size"],
+      "answer": "If the link is still open: email logistics AND post in the ops triage chat with the order number, person's name, their email, and the correct size. If the order already arrived, fill out the order issues form in the top right corner of the orders page.",
+      "next_step": null
+    },
+    {
+      "id": "shipping_address_change",
+      "category": "shipping",
+      "keywords": ["change address", "wrong address", "update address", "shipping address", "different address", "new address", "fix address"],
+      "answer": "Email logistics with the order number and the correct shipping address ASAP — once it ships, address changes are much harder. Use the ops triage chat for maximum coverage.",
+      "next_step": "Subject: 'Address Change Needed - Order #[number]'"
+    },
+    {
+      "id": "order_edit_after_placing",
+      "category": "shipping",
+      "keywords": ["change order", "edit order", "modify order", "already placed", "order already placed", "change qty", "add items", "remove items", "wrong order"],
+      "answer": "Email logistics with the order number and the specific change needed. The earlier you catch it, the more likely they can fix it before production. Use the ops triage chat for maximum coverage.",
+      "next_step": "Subject: 'Order Edit Needed - Order #[number]'"
+    },
+    {
+      "id": "orders_download_csv",
+      "category": "shipping",
+      "keywords": ["list of people who ordered", "who ordered", "download orders", "see who ordered", "order list", "csv download", "list of orders"],
+      "answer": "Go to the orders page, click 'Download CSV', and send it to the client.",
+      "next_step": null
+    },
+
+    {
+      "id": "samples_how_to_order",
+      "category": "samples",
+      "keywords": ["how to order samples", "order a sample", "request samples", "sample form", "get samples", "sample request"],
+      "answer": "Go to v4 > Order > Request Sample and fill out the form. For FP style codes (e.g. FP94, FP87): select Fresh Prints as the supplier. For non-FP styles: change the supplier dropdown at the top to the correct supplier (e.g. ssactivewear). For unlisted styles: select 'Other'.",
+      "next_step": null
+    },
+    {
+      "id": "samples_not_on_form",
+      "category": "samples",
+      "keywords": ["not on form", "can't find on sample", "not showing up", "sample form doesn't have", "style not on sample", "not an option"],
+      "answer": "First check that the style/color is in stock on the stock checker and inventory tab — if it's MTO (made to order), you won't be able to sample it. For non-FP supplier styles: change the supplier dropdown to the correct supplier (e.g. ssactivewear). If you still can't find it, fill out a helpform — logistics can help if it's in stock.",
+      "next_step": null
+    },
+    {
+      "id": "samples_how_many",
+      "category": "samples",
+      "keywords": ["how many samples", "how many to order", "how much samples", "samples for meeting", "samples strategy"],
+      "answer": "Order enough to give away to 3-5 of the most influential decision makers — think Apparel, Bid Day, Recruitment, Philanthropy, President. Bring samples to in-person meetings.",
+      "next_step": null
+    },
+
+    {
+      "id": "philanthropy_setup",
+      "category": "philanthropy",
+      "keywords": ["philanthropy", "fundraiser", "donation", "charity", "nonprofit", "raise money", "give back", "donation order"],
+      "answer": "Add a few dollars to the quoter price. For example, if the quoter is $25 and the client wants to raise $5 per shirt, list for $30 and keep the price the same regardless of how many people order. Then go on HelpJuice and fill out a fundraiser request — include the order number, donation amount per shirt, and the name + shipping address for the donation check (make sure the name on the check matches the person responsible for cashing it). Finance will cut a check. You can also include a CrowdChange URL if they want to donate to a link instead.",
+      "next_step": "Make sure your GPM is approved on the doc if it's below 40%"
+    },
+    {
+      "id": "philanthropy_calculate",
+      "category": "philanthropy",
+      "keywords": ["calculate donation", "how much will they get", "donation amount", "how to calculate", "fundraiser amount", "check amount"],
+      "answer": "Look up the style + qty in the quoter to get the base cost per shirt. Subtract that from the selling price = donation per shirt. For example, if the quoter is $25 and the client wants to raise $5 per shirt, list for $30. Multiply by total units sold = total check amount (e.g. $5 x 36 = $180). Make sure GPM is approved on the doc if it's below 40%.",
+      "next_step": null
+    },
+
+    {
+      "id": "custom_names_how",
+      "category": "custom_names",
+      "keywords": ["custom names", "custom numbers", "personalized", "individual names", "name on shirt", "number on shirt", "how do custom names work"],
+      "answer": "On the proof, select 'Custom Names' as the decoration method. Make a spreadsheet with columns: Name, Custom Name, Size. For individual shipping, upload a CSV with name, size, and shipping address to the order page.",
+      "next_step": "Custom names with the same design still count toward the same minimum"
+    },
+
+    {
+      "id": "platform_login",
+      "category": "platform",
+      "keywords": ["how to log in", "how do i log in", "log in to v4", "can't log in", "login", "sign in", "access v4", "get into v4", "woot woot", "wootwoot", "platform login", "forgot password"],
+      "answer": "Log in at v4.freshprints.com with your Google account (your woot woot email — the @freshprints.com one). If you're locked out, email support.",
+      "next_step": null
+    },
+    {
+      "id": "platform_wootwoot",
+      "category": "platform",
+      "keywords": ["woot woot email", "what is woot woot", "wootwoot", "fresh prints email", "my fp email", "company email"],
+      "answer": "Your woot woot email is your @freshprints.com email — it's what you use to log into v4 and Thoughtspot. Check your onboarding email if you've forgotten it.",
+      "next_step": null
+    },
+    {
+      "id": "platform_helpform",
+      "category": "platform",
+      "keywords": ["where is the helpform", "how to use helpform", "can't find helpform", "where do i find the helpform", "what is the helpform", "helpform location"],
+      "answer": "The helpform is in the bottom-left corner of v4. Use it when you need help with something that's not in HelpJuice and doesn't have an existing order number.",
+      "next_step": null
+    },
+    {
+      "id": "product_not_in_catalog",
+      "category": "routing",
+      "keywords": ["not in catalog", "not in portal", "don't have this", "can't find product", "custom product", "not on solutions portal", "not an fp product", "we don't carry", "specialty item", "hard to find"],
+      "answer": "Submit through the helpform in the bottom-left corner of v4, under 'product/stock question'. Include: the specific item, brand if known, qty, and deadline. If the client is ordering 200+ units and we need to make the garment from scratch, use the FP collab line.",
+      "next_step": null
+    },
+    {
+      "id": "new_product_sourcing",
+      "category": "routing",
+      "keywords": ["source this", "can we get this", "where to source", "find a supplier", "unique item", "custom sourcing", "not a standard item", "can fp do this", "custom color", "custom garment"],
+      "answer": "Use the helpform in v4 (bottom-left corner). For custom colors of existing garments: upload a reference pic of the fabric pattern/color and ask the art team for a digital mockup (use an existing style code and refer to the MTO guide on HelpJuice). If the client wants a product created from scratch that doesn't already exist, fill out the FP collab line on the helpform.",
+      "next_step": null
+    },
+    {
+      "id": "marks_approval_process",
+      "category": "routing",
+      "keywords": ["marks approval", "licensing approval", "collegiate marks", "university marks", "how does marks work", "get marks approved", "marks process", "marks team"],
+      "answer": "Submit the design through v4 — the licensing team reviews it. Standard turnaround is 1-3 business days. For questions, email the licensing team directly, use the ops triage chat, or fill out a helpform.",
+      "next_step": "Don't open the group order link until marks are approved for collegiate designs"
+    }
+  ],
+
+  "helpjuice_redirects": [
+    {
+      "category": "product_availability",
+      "keywords": ["do we carry", "do you have", "is this in stock", "style code", "do we sell", "fp101", "fp87", "specific style", "bella canvas", "gildan", "comfort colors", "in stock", "style available"],
+      "response": "Check HelpJuice for product and stock info.",
+      "search_suggestion": "Search: '[garment name] style code' or '[brand] available styles'"
+    },
+    {
+      "category": "licensing",
+      "keywords": ["licensing guidelines", "clc rules", "what is licensed", "licensed marks", "licensed product", "clc licensed"],
+      "response": "Check HelpJuice for licensing guidelines by school.",
+      "search_suggestion": "Search: '[school name] licensing' or 'marks approval process'"
+    },
+    {
+      "category": "print_types",
+      "keywords": ["print type", "dtg", "embroidery", "screen print", "differences between", "which print", "best print for", "print options", "what print types"],
+      "response": "Check the solutions portal in HelpJuice for full print type comparisons.",
+      "search_suggestion": "Search: 'print types comparison' or '[specific print type]'"
+    },
+    {
+      "category": "order_process",
+      "keywords": ["how to place an order", "ordering process", "steps to order", "how does ordering work", "how to submit order"],
+      "response": "HelpJuice has full walkthrough guides for placing orders.",
+      "search_suggestion": "Search: 'how to place an order' or 'order process walkthrough'"
+    }
+  ],
+
+  "escalation_triggers": [
+    "order number",
+    "order #",
+    "order issue",
+    "it's urgent",
+    "super urgent",
+    "emergency",
+    "this is bad",
+    "they're threatening",
+    "really mad",
+    "client is upset",
+    "they want to cancel",
+    "already shipped wrong",
+    "production error",
+    "never arrived and event is",
+    "event is tomorrow",
+    "commission dispute",
+    "not getting paid",
+    "they haven't paid",
+    "invoice overdue",
+    "60 days",
+    "lawsuit",
+    "threatening",
+    "event is this weekend",
+    "missing and event",
+    "wrong shirts arrived",
+    "completely wrong"
+  ]
+}
